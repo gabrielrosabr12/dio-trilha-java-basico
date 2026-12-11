@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import java.util.Locale;
 
-public class ContaBancaria {
+public class ContaTerminal {
 
     public static void main(String[] args) throws Exception {
         // sc recebe uma nova instancia do Scanner, que é usado para ler a entrada do usuário. 

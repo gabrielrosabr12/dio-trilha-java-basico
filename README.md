@@ -35,8 +35,6 @@ java ContaTerminal
 
 ```
 
-
-
 ## Exemplo de uso
 
 ```text
